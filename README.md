@@ -37,9 +37,10 @@ Built using modern technologies with focus on performance, scalability, and clea
 
 ## 📂 Project Structure
 
+```text
 project-root/
 │── src/
-│ ├── components/
+│ ├── - components/
 │ ├── screens/
 │ ├── services/
 │ ├── redux/
@@ -49,26 +50,30 @@ project-root/
 │── backend/
 │── README.md
 
-
+```
 
 ---
 
 ## ⚙️ Installation & Setup
 
-### 1️⃣ Clone the repository
 ```bash
+### 1️⃣ Clone the repository
 git clone https://github.com/izarvek/blinkit-mobile-app.git
-cd blinkit-app
+cd blinkit-app 
+```
 
 ### 2️⃣ Install dependencies
 ```bash
-flutter pub get
+flutter pub get 
+```
 
 ### 3️⃣ Setup environment variables
 ```bash
 API_URL=your_api_url
-DB_URL=your_database_url
+DB_URL=your_database_url 
+```
 
 ### 4️⃣ Run the project
 ```bash
-flutter run
+flutter run 
+```
