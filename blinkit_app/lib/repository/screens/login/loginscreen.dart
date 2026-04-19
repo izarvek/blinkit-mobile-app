@@ -1,3 +1,4 @@
+import 'package:blinkit_app/repository/screens/bottomnav/bottomnavscreen.dart';
 import 'package:blinkit_app/repository/widgets/uihelper.dart';
 import 'package:flutter/material.dart';
 
@@ -11,6 +12,7 @@ class Loginscreen extends StatelessWidget {
         child: Column(
           // mainAxisAlignment: MainAxisAlignment.center,
           children: [
+            SizedBox(height: 10),
             Uihelper.CustomImage(img: 'Blinkit Onboarding Screen.png'),
             SizedBox(height: 30),
             Uihelper.CustomImage(img: 'image 10.png'),
@@ -21,7 +23,7 @@ class Loginscreen extends StatelessWidget {
               fontweight: FontWeight.bold,
               fontsize: 20,
             ),
-            SizedBox(height: 20),
+            SizedBox(height: 30),
             Card(
               elevation: 4,
               shape: RoundedRectangleBorder(
@@ -56,7 +58,14 @@ class Loginscreen extends StatelessWidget {
                       height: 48,
                       width: 295,
                       child: ElevatedButton(
-                        onPressed: () {},
+                        onPressed: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (context) => Bottomnavscreen(),
+                            ),
+                          );
+                        },
                         style: ElevatedButton.styleFrom(
                           backgroundColor: Color(0XFFE23744),
                           shape: RoundedRectangleBorder(
