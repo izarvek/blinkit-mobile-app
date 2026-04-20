@@ -39,16 +39,37 @@ Built using modern technologies with focus on performance, scalability, and clea
 
 ```text
 project-root/
-│── src/
-│ ├── - components/
-│ ├── screens/
-│ ├── services/
-│ ├── redux/
-│ └── utils/
 │
-│── assets/
-│── backend/
-│── README.md
+├── .github/                 # CI/CD workflows, issue templates
+├── assets/                  # Fonts, static images, global styles
+├── backend/                 # Backend source code (if monorepo)
+├── docs/                    # Architecture diagrams, API specs, onboarding
+│
+├── src/
+│   ├── api/                 # Global Axios/Fetch instances, interceptors, base URLs
+│   ├── assets/              # Localized assets for the frontend
+│   ├── components/          # Shared atomic UI components (Buttons, Inputs, Loaders)
+│   ├── constants/           # Global constants (Enums, Theme, App Strings)
+│   ├── features/            # THE CORE: Modular feature-based folders
+│   │   ├── auth/            # Everything related to Authentication
+│   │   │   ├── components/  # Auth-specific UI (LoginForm, SocialButtons)
+│   │   │   ├── screens/     # LoginScreen, RegisterScreen
+│   │   │   ├── services/    # authService.ts (API calls)
+│   │   │   ├── store/       # authSlice.ts (Redux)
+│   │   │   └── utils/       # Validation logic for auth
+│   │   ├── cart/            # Everything related to Cart functionality
+│   │   └── products/        # Everything related to Product catalog
+│   ├── hooks/               # Custom global React hooks (useAuth, useLocalStorage)
+│   ├── navigation/          # Navigation config, Deep linking, Routes
+│   ├── store/               # Redux root configuration (rootReducer, middleware)
+│   ├── types/               # Global TypeScript interfaces/types
+│   └── utils/               # Global helper functions (formatDate, currencyConverter)
+│
+├── tests/                   # Integration and E2E tests (Jest, Cypress, Detox)
+├── .env.example             # Template for environment variables
+├── .eslintrc.json           # Strict linting rules
+├── .prettierrc              # Code formatting rules
+└── README.md                # High-quality documentation
 
 ```
 
